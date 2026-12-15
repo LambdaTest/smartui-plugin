@@ -1,0 +1,5 @@
+interface:
+  display_name: "Set up SmartUI"
+  short_description: "Set up SmartUI visual testing"
+policy:
+  allow_implicit_invocation: true

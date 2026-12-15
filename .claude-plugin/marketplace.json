@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "testmu-smartui",
+  "owner": {
+    "name": "TestMu AI",
+    "email": "aiplugins@testmuai.com"
+  },
+  "metadata": {
+    "description": "SmartUI visual testing from TestMu AI (formerly LambdaTest) inside your coding agent."
+  },
+  "plugins": [
+    {
+      "name": "smartui",
+      "source": "./",
+      "description": "SmartUI visual testing in one install: the SmartUI MCP server, the SmartUI skill and /smartui commands. Set up snapshots, run a build and review the visual diff without leaving the agent.",
+      "category": "testing"
+    }
+  ]
+}

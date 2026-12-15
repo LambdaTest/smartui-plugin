@@ -1,0 +1,5 @@
+interface:
+  display_name: "SmartUI Capture"
+  short_description: "Snapshot a list of URLs in SmartUI as DOM, no test code"
+policy:
+  allow_implicit_invocation: true
