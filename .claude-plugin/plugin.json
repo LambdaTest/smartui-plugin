@@ -2,7 +2,7 @@
   "name": "smartui",
   "displayName": "SmartUI Visual Testing",
   "version": "0.1.0",
-  "description": "SmartUI visual testing in one install: the SmartUI MCP server, the SmartUI skill and /smartui commands. Set up snapshots, run a build and review the visual diff without leaving the agent.",
+  "description": "SmartUI visual testing by TestMu AI in your coding agent: the SmartUI MCP server and skills to set up snapshots, capture any URL including localhost as DOM, baseline and compare after a change, and review the visual diff without leaving the agent.",
   "author": {
     "name": "TestMu AI",
     "email": "aiplugins@testmuai.com",
@@ -15,6 +15,19 @@
     "testmu-ai",
     "visual-testing",
     "visual-regression",
-    "screenshot-comparison"
-  ]
+    "screenshot-comparison",
+    "mcp"
+  ],
+  "documentationUrl": "https://www.testmuai.com/support/docs/smart-visual-regression-testing/",
+  "privacyPolicyUrl": "https://www.testmuai.com/legal/privacy/",
+  "termsOfServiceUrl": "https://www.testmuai.com/legal/terms-of-service/",
+  "supportUrl": "https://github.com/LambdaTest/smartui-plugin/issues",
+  "license": "Apache-2.0",
+  "network": {
+    "hosts": [
+      "api.lambdatest.com",
+      "smartui.lambdatest.com",
+      "registry.npmjs.org"
+    ]
+  }
 }
