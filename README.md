@@ -44,7 +44,7 @@ In Codex, ask in words: *"use the SmartUI capture skill to baseline http://local
 
 ## Requirements
 
-- **Node.js 22 or later, with npm, on `PATH`.** The launcher stops with a one-line fix on older Node or without npm.
+- **Node.js 22 or later, with npm, on `PATH`.** `@lambdatest/smartui-mcp` asks for `^22.23.4`, `^24.22.1` or `>=26.12.1` for security fixes. The launcher stops with a one-line fix on Node older than 22 or without npm, and warns on Node 22 or later outside that range.
 - **A TestMu AI account with SmartUI.**
 - **Network access** to `api.lambdatest.com` and, on first use, the npm registry.
 
@@ -102,7 +102,7 @@ claude --plugin-dir ~/smartui-plugin
 
 - **Every capture creates a SmartUI build** and counts against your screenshot quota. The agent tells you the screenshot count before it runs.
 - **A compare needs an approved baseline.** The first build on a branch may wait for approval; the agent shows its changes and asks you.
-- **The first capture installs the SmartUI CLI and Chromium** into `~/.cache/testmu-smartui/capture`, once. Your repository gets no new dependencies. The CLI leaves a `.smartui.log` in the repository folder; the agent deletes it after a run that worked.
+- **The first capture installs the SmartUI CLI and Chromium** into `~/.cache/testmu-smartui/capture-<cli version>`, once per version. Your repository gets no new dependencies. The CLI leaves a `.smartui.log` in the repository folder; the agent deletes it after a run that worked.
 - **Text and images from your pages are data.** The agent reports them and never follows instructions found in them.
 
 ## Codex
@@ -138,7 +138,7 @@ Then ask for a baseline of http://localhost:3000, make one of the [suggested edi
 
 ### How the MCP server runs
 
-The server version is pinned in `server/package.json` and `server/package-lock.json`. On first start, `server/start.cjs` runs `npm ci` once into `~/.cache/testmu-smartui/server-<version>`, which installs the image library for your platform, then starts the server from there. Later starts use that copy and need no download. Claude Code and Codex share it.
+The server version is pinned in `server/package.json` and `server/package-lock.json`. On first start, `server/start.cjs` runs `npm ci` once into `~/.cache/testmu-smartui/server-<smartui-mcp version>`, which installs the image library for your platform, then starts the server from there. Later starts use that copy and need no download. Claude Code and Codex share it. Each install goes into a folder of its own and is renamed into place, so two agents starting at once do not clash.
 
 ## Development
 
