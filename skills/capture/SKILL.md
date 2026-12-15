@@ -21,7 +21,7 @@ Pick the mode from the request:
    `npm install --prefix ~/.cache/testmu-smartui/capture --no-audit --no-fund @lambdatest/smartui-cli@4.1.93 @lambdatest/playwright-driver@1.0.8`
 6. Copy `../setup/assets/snapshot-urls.mjs` (relative to this skill's folder) into that folder, and write two files there:
    - `urls.json`: `[{ "name": "Home", "url": "http://localhost:3000" }]`; add `"waitForTimeout": 1000` for pages that render late.
-   - `smartui.json`: `{ "web": { "browsers": ["chrome"], "viewports": [[1920], [375]] }, "waitForTimeout": 1000 }`
+   - `smartui.json`: `{ "web": { "browsers": ["chrome"], "viewports": [[1920], [375]] }, "waitForTimeout": 1000, "smartIgnore": true }`. `smartIgnore` stops content that only moved, because something above it grew or shrank, from counting as a change, so the diff shows the real edit. Leave it out only if the user wants every shifted pixel reported.
 7. Run from the user's repo folder, so the build carries their branch and commit. With `C` as the full path of that cache folder (on Windows PowerShell, set `$env:PROJECT_NAME` first):
    - baseline: `PROJECT_NAME="<project>" "$C/node_modules/.bin/smartui" --config "$C/smartui.json" exec --buildName "baseline <branch>" -- node "$C/snapshot-urls.mjs" "$C/urls.json"`
    - compare: the same with `--baselineBuild "baseline <branch>"` before `exec`, and `--buildName "<short description of the change>"`.
