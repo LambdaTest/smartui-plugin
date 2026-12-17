@@ -1,9 +1,9 @@
 {
   "name": "smartui-plugin-server",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Pinned SmartUI MCP server for the SmartUI agent plugin. start.cjs installs it once per smartui-mcp version and runs it.",
   "dependencies": {
-    "@lambdatest/smartui-mcp": "0.2.0"
+    "@lambdatest/smartui-mcp": "0.2.1"
   }
 }
