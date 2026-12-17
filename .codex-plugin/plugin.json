@@ -1,0 +1,48 @@
+{
+  "name": "smartui",
+  "version": "0.1.0",
+  "description": "SmartUI visual testing by TestMu AI in your coding agent: the SmartUI MCP server and skills to set up snapshots, capture any URL including localhost as DOM, baseline and compare after a change, and review the visual diff without leaving the agent.",
+  "author": {
+    "name": "TestMu AI (formerly LambdaTest)",
+    "email": "aiplugins@testmuai.com",
+    "url": "https://www.testmuai.com"
+  },
+  "homepage": "https://github.com/LambdaTest/smartui-plugin",
+  "repository": "https://github.com/LambdaTest/smartui-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "smartui",
+    "testmu-ai",
+    "visual-testing",
+    "visual-regression",
+    "screenshot-comparison",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.codex-mcp.json",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "SmartUI by TestMu AI",
+    "shortDescription": "Visual testing in your agent",
+    "developerName": "TestMu AI",
+    "category": "Developer Tools",
+    "websiteURL": "https://www.testmuai.com/visual-regression-testing/",
+    "defaultPrompt": [
+      "Set up SmartUI visual testing for this project",
+      "Baseline http://localhost:3000 in SmartUI, then compare after my change",
+      "Review the latest SmartUI build"
+    ],
+    "longDescription": "Use SmartUI by TestMu AI to catch visual changes before they ship. Codex sets SmartUI up in your tests, captures any list of URLs, localhost included, as DOM snapshots with no test code, keeps a baseline per branch and compares after your change, then reviews the diff with the page changes that explain it. Requires Node.js 22 or later and a TestMu AI account; log in once with `npx @lambdatest/smartui-cli login`. Changes to your SmartUI account, such as approving screenshots, ask you first.",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "supportURL": "https://github.com/LambdaTest/smartui-plugin/issues",
+    "privacyPolicyURL": "https://www.testmuai.com/legal/privacy/",
+    "termsOfServiceURL": "https://www.testmuai.com/legal/terms-of-service/",
+    "composerIcon": "./assets/smartui.svg",
+    "composerIconDark": "./assets/smartui-dark.svg",
+    "logo": "./assets/smartui.svg",
+    "logoDark": "./assets/smartui-dark.svg"
+  }
+}

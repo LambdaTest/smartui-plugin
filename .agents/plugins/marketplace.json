@@ -1,0 +1,21 @@
+{
+  "name": "testmu-smartui",
+  "interface": {
+    "displayName": "SmartUI by TestMu AI"
+  },
+  "plugins": [
+    {
+      "name": "smartui",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE",
+        "products": ["CODEX"]
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "testmu-smartui",
+  "owner": {
+    "name": "TestMu AI (formerly LambdaTest)",
+    "email": "aiplugins@testmuai.com"
+  },
+  "metadata": {
+    "description": "SmartUI visual testing from TestMu AI (formerly LambdaTest) inside your coding agent."
+  },
+  "plugins": [
+    {
+      "name": "smartui",
+      "source": "./",
+      "description": "SmartUI visual testing by TestMu AI in your coding agent: the SmartUI MCP server and skills to set up snapshots, capture any URL including localhost as DOM, baseline and compare after a change, and review the visual diff without leaving the agent.",
+      "category": "testing"
+    }
+  ]
+}

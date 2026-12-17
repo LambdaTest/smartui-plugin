@@ -1,0 +1,5 @@
+interface:
+  display_name: "Check SmartUI build"
+  short_description: "Review the latest visual diff"
+policy:
+  allow_implicit_invocation: true

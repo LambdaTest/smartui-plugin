@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "smartui": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/start.cjs"]
+    }
+  }
+}

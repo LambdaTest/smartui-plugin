@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "smartui": {
+      "command": "node",
+      "args": [
+        "./server/start.cjs"
+      ],
+      "cwd": ".",
+      "env_vars": [
+        "LT_USERNAME",
+        "LT_ACCESS_KEY"
+      ],
+      "startup_timeout_sec": 60
+    }
+  }
+}
